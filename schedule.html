@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refassign</title>
+    <meta name = "description" content = "Assigning referees">
+    <meta name = "author" content = "Gabriel Del Cid Pinto">
+    <link rel = "stylesheet" href = "schedule.css">
+    
+
+</head>
+<body>
+
+    <header class = "header"> 
+        <h1>Refassign</h1>
+        <p>Assigning referees faster than ever</p>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class = "schedule">
+             <h2>My Schedule</h2>
+             <p>View and manage your upcoming matches.</p>
+        
+            <div class="calendar">
+                <div class="scdlHeader">
+                    <button id = "prevBtn">&lt;</button>
+                    <div class="monthYear" id ="monthYear"></div> 
+                    <button id="nextBtn">&gt;</button>
+                </div>  
+                <div class="days">
+                    <div class="day">Mon</div>
+                    <div class="day">Tue</div>
+                    <div class="day">Wed</div>
+                    <div class="day">Thu</div>
+                    <div class="day">Fri</div>
+                    <div class="day">Sat</div>
+                    <div class="day">Sun</div>
+                </div>
+                <div class="dates" id="dates"></div>
+            </div>
+        </section> 
+
+        <section class="venue-section">
+            <h2>Find Game Venue</h2>
+            <p>Search for the school, gym, arena, or address of your game.</p>
+
+            <form id="venueForm">
+                <label for="venueInput">Venue or Address</label>
+                <input
+                  type="text"
+                  id="venueInput"
+                  placeholder="Example: Lincoln High School Los Angeles"
+                  required
+                >
+                <button type="submit">Search</button>
+            </form>
+
+            <div id="venueResults"></div>
+
+        
+            <div class="saved-venues-box">
+                <h2>My Saved Locations</h2>
+                <div id="savedAddressesList"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="schedule.js"></script>
+</body>
+</html>
