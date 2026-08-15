@@ -251,3 +251,27 @@ main {
     background-color: #5a6268;
 }
 
+@media (max-width: 37.5rem){
+    .navbar ul {
+        flex-direction: column;
+    }
+
+    .navbar a {
+        padding: 5px 15px;
+    }
+
+    .hero h2,
+    .contact-section h2 {
+        font-size: 22px;
+    }
+
+    .calendar {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .date {
+        width: 32px;
+        height: 32px;
+    }
+}

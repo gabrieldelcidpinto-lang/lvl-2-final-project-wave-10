@@ -2,20 +2,18 @@ body {
     margin: 0px;
     min-height: 100vh;
     font-family: Arial, sans-serif;
-    background-color: #f8f9fa; /* Light, crisp gray background */
-    color: #212529; /* Dark neutral charcoal text */
+    background-color: #f8f9fa;
+    color: #212529; 
 }
-
 h1, h2, h3 {
     margin-top: 0;
 }
 
-/* --- HEADER & NAVIGATION --- */
 
 .header {
     text-align: center;
     padding: 25px 20px;
-    background-color: #8b001a; /* Vibrant Flag Red */
+    background-color: #8b001a; 
     color: white;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
@@ -29,7 +27,7 @@ h1, h2, h3 {
 
 .navbar ul {
     list-style: none;
-    background-color: #0033a0; /* Chilean Royal Blue */
+    background-color: #0033a0; 
     padding: 0px;
     margin: 15px 0 0 0;
     overflow: hidden;
@@ -53,10 +51,10 @@ h1, h2, h3 {
 }
 
 .navbar a:hover {
-    background-color: #002266; /* Deeper dark blue shadow contrast */
+    background-color: #002266; 
 }
 
-/* --- MAIN CONTENT LAYOUT --- */
+
 
 main {
     display: flex;
@@ -66,7 +64,7 @@ main {
     padding: 40px 20px;
 }
 
-/* --- HERO SECTION --- */
+
 
 .hero {
     width: 100%;
@@ -77,11 +75,11 @@ main {
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
     text-align: center;
     box-sizing: border-box;
-    border-top: 5px solid #d80027; /* Canadian Red top line accent */
+    border-top: 5px solid #d80027; 
 }
 
 .hero h2 {
-    color: #0033a0; /* Royal Blue Title */
+    color: #0033a0; 
     font-size: 28px;
     margin-bottom: 15px;
 }
@@ -92,7 +90,7 @@ main {
     color: #495057;
 }
 
-/* --- FEATURES SECTION --- */
+
 
 .features {
     width: 100%;
@@ -143,10 +141,10 @@ main {
 }
 
 .features li h3 {
-    color: #0033a0; /* Royal Blue */
+    color: #0033a0; 
     font-size: 18px;
     margin-bottom: 10px;
-    border-left: 4px solid #d80027; /* Flag Red Side Marker */
+    border-left: 4px solid #d80027; 
     padding-left: 10px;
 }
 
@@ -157,33 +155,33 @@ main {
     margin: 0;
 }
 
-/* --- CONTACT FORM SECTION --- */
+
 
 .contact-section {
     width: 100%;
-    max-width: 800px; /* Matches the exact width of your hero and features boxes */
+    max-width: 800px;
     background: white;
-    padding: 35px; /* Matches padding from your hero container */
+    padding: 35px;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05); /* Same container shadow */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
     box-sizing: border-box;
-    border-top: 5px solid #d80027; /* Canadian Red top line accent from your hero */
+    border-top: 5px solid #d80027; 
 }
 
 .contact-section h2 {
     text-align: center;
-    color: #0033a0; /* Royal Blue Title matching your hero style */
+    color: #0033a0; 
     font-size: 28px;
     margin-bottom: 25px;
-    border-bottom: 2px solid #dee2e6; /* Matching clean line look from features */
+    border-bottom: 2px solid #dee2e6; 
     padding-bottom: 12px;
 }
 
 #contactForm {
     display: flex;
     flex-direction: column;
-    gap: 15px; /* Balanced layout spacing */
-    max-width: 500px; /* Centers the actual form inputs for cleaner readability */
+    gap: 15px; 
+    max-width: 500px; 
     margin: 0 auto;
 }
 
@@ -191,17 +189,17 @@ main {
     font-size: 14px;
     font-weight: bold;
     color: #212529;
-    margin-bottom: -5px; /* Pulls text label right up to its box */
+    margin-bottom: -5px; 
 }
 
 #contactForm input, 
 #contactForm textarea {
     padding: 12px 15px;
-    border: 1px solid #e9ecef; /* Clean border color matching your feature list items */
-    background-color: #f8f9fa; /* Matches feature box background fill color */
-    border-radius: 8px; /* Smooth corners matching your features blocks */
+    border: 1px solid #e9ecef;
+    background-color: #f8f9fa; 
+    border-radius: 8px; 
     font-size: 14px;
-    font-family: inherit; /* Keeps Arial consistency */
+    font-family: inherit; 
     outline: none;
     color: #495057;
     transition: border-color 0.2s, background-color 0.2s;
@@ -214,13 +212,13 @@ main {
 
 #contactForm input:focus, 
 #contactForm textarea:focus {
-    background-color: #fff; /* Lightens up on interaction click */
-    border-color: #0033a0; /* Chilean Royal Blue Focus Border Accent */
+    background-color: #fff;
+    border-color: #0033a0;
 }
 
 #contactForm button[type="submit"] {
     padding: 14px 20px;
-    background-color: #d80027; /* Radiant Flag Red Primary Action Button */
+    background-color: #d80027;
     color: white;
     border: none;
     border-radius: 8px;
@@ -232,9 +230,24 @@ main {
 }
 
 #contactForm button[type="submit"]:hover {
-    background-color: #b30020; /* Darker red hover contrast style */
+    background-color: #b30020; 
 }
 
 #contactForm button[type="submit"]:active {
-    transform: scale(0.99); /* Click interaction feedback layout response */
+    transform: scale(0.99); 
+}
+
+@media (max-width: 37.5rem){
+    .navbar ul {
+        flex-direction: column;
+    }
+
+    .navbar a {
+        padding: 5px 15px;
+    }
+
+    .hero h2,
+    .contact-section h2 {
+        font-size: 22px;
+    }
 }
